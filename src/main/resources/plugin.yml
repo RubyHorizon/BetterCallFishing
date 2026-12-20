@@ -9,7 +9,6 @@ softdepend:
   - ItemsAdder
   - MythicMobs
 authors: [ Shershnyaga_ ]
-website: shershnyaga.me
 commands:
   bettercallfishing:
     usage: /bettercallfishing <args>
