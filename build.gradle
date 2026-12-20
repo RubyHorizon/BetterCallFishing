@@ -6,6 +6,11 @@ plugins {
 group = 'me.sherhsnyaga'
 version = '3.0.0'
 repositories {
+    mavenLocal {
+        content {
+            includeGroup('team.rubyhorizon.lib')
+        }
+    }
     mavenCentral()
     maven {
         name = "papermc-repo"
